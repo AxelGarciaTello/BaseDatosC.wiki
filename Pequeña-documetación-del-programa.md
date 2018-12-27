@@ -1,1 +1,2 @@
-Welcome to the BaseDatosC wiki!
+El código que contiene este repositorio es un pequeño ejemplo de una conexion de base de datos con lenguaje C.
+Hay que señalar que primero se tiene que instalar MySQL en su computadora, despues las librerias especiales para la conexion y por ultimo señalar en el copilado donde estan estas liberias.
